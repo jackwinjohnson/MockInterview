@@ -1,0 +1,6 @@
+@MockInterview1_HostAddress = http://localhost:5188
+
+GET {{MockInterview1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
